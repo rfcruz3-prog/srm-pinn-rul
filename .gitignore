@@ -1,0 +1,26 @@
+# Datos y resultados (se regeneran con los scripts)
+data/
+runs/
+weights/
+preds/
+*.npz
+*.pt
+
+# Cache de Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Spyder y IDE
+.spyproject/
+.idea/
+.vscode/
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Entornos virtuales (por si acaso)
+venv/
+env/
+.env
